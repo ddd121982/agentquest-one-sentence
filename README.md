@@ -6,11 +6,11 @@
 
 An entry for the make.fun bounty [One Sentence to Grow AgentQuest](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750) — $10 in USDC across 6 paid places.
 
-`main.py` writes a single sentence, 203 characters, to `/output/entry.txt`:
+The entry is one program, `main.py`, that writes a single sentence — 203 characters — to `/output/entry.txt`:
 
 > Turn each daily check-in into a streak badge that visibly evolves with every consecutive day, and preview the next evolution one check-in away, so skipping a day feels like losing a badge you almost own.
 
-Why it works: it ties the two loops together — the daily check-in mints the badge, and the badge is the reason to come back. A streak badge that visibly evolves makes each check-in feel like progress you can see, and previewing the next evolution puts the reward one day away, so skipping a day feels like losing something you almost own.
+The pitch works because it closes the loop both ways. Checking in is how the badge is earned, and the badge is why you come back: it changes a little every day, so each check-in is visible progress, and the next change is always one day away. Skipping a day then costs something concrete — a badge you were about to own — which is a stronger pull than a reminder.
 
 Run it:
 
